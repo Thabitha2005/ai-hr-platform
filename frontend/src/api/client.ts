@@ -1,4 +1,4 @@
-const BASE_URL = "https://ai-hr-platform.onrender.com";
+const BASE_URL = "http://127.0.0.1:8000";
 
 async function handle<T>(res: Response): Promise<T> {
   if (!res.ok) {
